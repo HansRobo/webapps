@@ -173,6 +173,7 @@
     ROBOTAXI_GENERIC:       { id: "robotaxi-generic",       label: "ロボタクシー（車種詳細不明）" },
     SPECIAL_EQUIPMENT_VEHICLE:{ id: "special-equipment-vehicle", label: "特別装置自動車（ハンドル・ペダルなし）" },
     EVERSUM_BUS:            { id: "eversum-bus",            label: "eVersum 自動運転バス" },
+    TIER_IV_MINIBUS_2:      { id: "tier-iv-minibus-2",      label: "ティアフォー Minibus 2.2" },
     UNKNOWN:                { id: "unknown-vehicle",        label: "詳細不明" },
   };
 
@@ -706,6 +707,9 @@
     "静岡市（静岡県）",
     "養父市（兵庫県）",
     "香川県土庄町",
+    "一般社団法人バス協調・共創プラットフォームひろしま",
+    "広島交通株式会社",
+    "広島市（広島県）",
   ];
 
   // ─────────────────────────────────────────────

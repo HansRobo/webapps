@@ -5878,23 +5878,27 @@ const EXPERIMENTS = [
       name: { value: "大阪市内路線バス25号系統 自動運転バス実証計画", refs: [1] },
       location: { value: "大阪府大阪市（地下鉄住之江公園〜住吉車庫）", lat: 34.609, lng: 135.482, refs: [1] },
       prefecture: { value: PREF.OSAKA, refs: [1] },
-      period: { value: "実施時期未定", refs: [1] },
-      status: { value: STATUS.PLANNED, refs: [1] },
+      period: { value: "2026年12月7日〜（乗客を乗せない走行実証。NTTドコモビジネスとの通信実証は2026年12月17日〜2027年1月18日。乗客を乗せた営業運行は後日公表）", refs: [2] },
+      status: { value: STATUS.PLANNED, refs: [2] },
       description: {
-        value: "Osaka Metroが大阪市の支援を受け、万博会場内外や森之宮・京橋地区等で蓄積した知見を大阪市内の既存路線バスへ展開する実証計画。大阪シティバス25号系統で、市街地における自動運転システムの検証・開発、信号協調等のインフラ設備を活用した検証、実証運行に取り組む。実施時期等の詳細は今後公表予定。",
-        refs: [1]
+        value: "Osaka Metroが大阪市の支援を受け、万博会場内外や森之宮・京橋地区等で蓄積した知見を大阪市内の既存路線バスへ展開する実証。大阪シティバス25号系統で、2026年12月7日から乗客を乗せずに運転士が乗務する手動運転または自動運転レベル2で繰り返し走行し、目標軌跡に沿った速度・ハンドル操作設定の調整や、灯色残秒数に基づき緩やかに減速する信号協調設備の検証を行う。あわせて総務省「地域社会DX推進パッケージ事業（自動運転レベル4検証タイプ）」の採択を受け、住之江公園前交差点付近でNTTドコモビジネスと通信安定化・路車協調実証を実施。高架橋脚側面のメタサーフェス反射板とWiGig（60GHz帯）による弱電界エリアでの通信維持、路側カメラ映像をMEC上の映像AIで解析し駐停車車両情報を低遅延で伝送する3車線区間での車線選択支援を検証する。安全確認と運転士研修の後、レベル2での乗客を乗せた営業運行を予定。",
+        refs: [1, 2]
       },
-      vehicle: { value: VEH.UNKNOWN, refs: [1] },
-      adSystem: { value: ADS.UNKNOWN, refs: [1] },
-      route: { value: "大阪シティバス25号系統（地下鉄住之江公園〜住吉車庫）", refs: [1] },
-      operationType: { value: "市街地での自動運転システム・信号協調等の検証、実証運行（詳細未定）", refs: [1] },
+      vehicle: { value: VEH.ISUZU_ERGA, refs: [2] },
+      adSystem: { value: ADS.UNKNOWN, refs: [2] },
+      route: { value: "大阪シティバス25号系統（地下鉄住之江公園〜住吉車庫前）、通信実証は住之江公園前交差点付近", refs: [1, 2] },
+      operationType: { value: "レベル2（運転士乗務、乗客なし）、将来的なレベル4を目指す", refs: [2, 3] },
       lv4Approval: { value: LV4_APPROVAL.NONE, refs: [] },
       stakeholders: [
         { role: "主体", name: "大阪市高速電気軌道株式会社", refs: [1] },
-        { role: "支援自治体", name: "大阪市（大阪府）", refs: [1] }
+        { role: "支援自治体", name: "大阪市（大阪府）", refs: [1] },
+        { role: "通信システム検証", name: "NTTドコモビジネス株式会社", refs: [2] },
+        { role: "通信環境評価", name: "ドコモ・テクノロジ株式会社", refs: [2] }
       ],
       references: [
-        { id: 1, title: "大阪市内路線バスにおける自動運転バス実証実験について", url: "https://autonomous.osakametro.co.jp/news/2026/02/375/", date: "2026-02-19", source: "Osaka Metro", checkedAt: null }
+        { id: 1, title: "大阪市内路線バスにおける自動運転バス実証実験について", url: "https://autonomous.osakametro.co.jp/news/2026/02/375/", date: "2026-02-19", source: "Osaka Metro", checkedAt: null },
+        { id: 2, title: "大阪市内路線バスにおける自動運転バス実証実験の開始～一部区間においてNTTドコモビジネスと自動運転バスの通信安定化・路車協調実証実験を実施します～", url: "https://subway.osakametro.co.jp/news/library/20261127_jidouunten_jikken_kaishi/jidouuntenbus_jikken_kaishi.pdf", date: "2026-11-27", source: "Osaka Metro", checkedAt: "2026-11-30T00:00:00Z" },
+        { id: 3, title: "Osaka Metro×NTTドコモビジネス、レベル4実現に向けた自動運転バス実証実験を開始", url: "https://news.mynavi.jp/techplus/article/20261127-5420943/", date: "2026-11-27", source: "マイナビニュース", checkedAt: "2026-11-30T00:00:00Z" }
       ]
     },
     {
@@ -6468,6 +6472,32 @@ const EXPERIMENTS = [
       ],
       references: [
         { id: 1, title: "京都府宮津市で自動運転EVバスの実証運行を実施", url: "https://prtimes.jp/main/html/rd/p/000000657.000032702.html", date: "2026-11-19", source: "NTT西日本（PR TIMES）", checkedAt: "2026-11-23T00:00:00Z" }
+      ]
+    },
+  {
+      id: "exp-284",
+      name: { value: "広島市 可部めぐりんバス AIを活用した自動運転バス実証運行（2026年度・ティアフォー Minibus2.2）", refs: [1] },
+      location: { value: "広島県広島市安佐北区（可部めぐりんバス 可部循環線）", lat: 34.517, lng: 132.508, refs: [1] },
+      prefecture: { value: PREF.HIROSHIMA, refs: [1] },
+      period: { value: "2026年9月1日〜2027年1月31日（トレーニング走行：2026年9月1日〜2027年1月8日、一般試乗：2027年1月9日〜31日（月・火運休））", refs: [1] },
+      status: { value: STATUS.ACTIVE, refs: [1] },
+      description: {
+        value: "一般社団法人バス協調・共創プラットフォームひろしまが主催し、広島交通が運行する可部めぐりんバス（可部循環線）での自動運転バス実証運行。前年度のティアフォー製Minibus1.0から車両をMinibus2.2に更新し、従来のルールベースに加えて運転パターンをAIに学習させる「AIベース」の自動運転を導入して性能向上を図る。2026年11月18日の改訂でAIの学習量を増やすためトレーニング走行期間を延長し、一般試乗の開始を2027年1月9日に変更。一般試乗は平日15便・土日祝12便、運賃無料。2027年度のレベル4認可取得を目指す。",
+        refs: [1]
+      },
+      vehicle: { value: VEH.TIER_IV_MINIBUS_2, refs: [1] },
+      adSystem: { value: ADS.TIER_IV, refs: [1] },
+      route: { value: "可部めぐりんバス 可部循環線（回送：北部医療センター安佐市民病院バス停〜広島交通勝木営業所）", refs: [1] },
+      operationType: { value: "レベル2（無料試乗）、2027年度のレベル4認可取得を目指す", refs: [1] },
+      lv4Approval: { value: LV4_APPROVAL.NONE, refs: [] },
+      stakeholders: [
+        { role: "主催", name: "一般社団法人バス協調・共創プラットフォームひろしま", refs: [1] },
+        { role: "運行事業者", name: "広島交通株式会社", refs: [1] },
+        { role: "車両開発・自動運転システム", name: "株式会社ティアフォー", refs: [1] },
+        { role: "自治体", name: "広島市（広島県）", refs: [1] }
+      ],
+      references: [
+        { id: 1, title: "自動運転バスの性能向上に向け、AIを活用した実証運行を実施します！", url: "https://www.city.hiroshima.lg.jp/buspf/1038971/1053533.html", date: "2026-08-27", source: "広島市", checkedAt: "2026-11-30T00:00:00Z" }
       ]
     },
 ];
