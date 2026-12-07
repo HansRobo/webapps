@@ -867,16 +867,16 @@ const EXPERIMENTS = [
       name: { value: "平塚市 路線バス自動運転実証（神奈川県・いすゞエルガEV）", refs: [1, 2] },
       location: { value: "神奈川県平塚市（平塚駅周辺）", lat: 35.328, lng: 139.350, refs: [1] },
       prefecture: { value: PREF.KANAGAWA, refs: [1] },
-      period: { value: "2025年11月〜（継続中）", refs: [1, 2] },
+      period: { value: "2024年1月〜（年度ごとに実施。2026年度は2026年12月16日〜25日・2027年1月7日〜21日の約20日間）", refs: [1, 2, 3] },
       status: { value: STATUS.ACTIVE, refs: [1] },
       description: {
-        value: "路線バスの運転士不足解消を目指し、いすゞ自動車のエルガEVプロトタイプとアイサンテクノロジーの高精度3次元地図を組み合わせた自動運転実証を実施。駐停車車両の自動回避やバス停への自動発着を検証し、大型EVバスと自動運転の組み合わせによるCO2削減効果も評価。",
-        refs: [1, 2]
+        value: "路線バスの運転士不足解消を目指し、いすゞ自動車のエルガEVプロトタイプとアイサンテクノロジーの高精度3次元地図を組み合わせた自動運転実証を実施。駐停車車両の自動回避やバス停への自動発着を検証し、大型EVバスと自動運転の組み合わせによるCO2削減効果も評価。平塚市・神奈川中央交通・三菱商事・アイサンテクノロジー・A-Drive・いすゞ自動車が2024年1月に連携協定を締結し、2023年度から毎年冬季に実証を継続。2026年度は平15系統（平塚駅南口〜すみれ平循環、約4.3km）で、予約不要・通常路線と同様の有償（大人230円、キャッシュレスのみ）で運行する。",
+        refs: [1, 2, 3]
       },
       vehicle: { value: VEH.ISUZU_ERGA_EV, refs: [1] },
       adSystem: { value: ADS.TIER_IV, refs: [2] },
-      route: { value: "平塚駅周辺の路線バスルート", refs: [1] },
-      operationType: { value: "レベル2（実証中）", refs: [1] },
+      route: { value: "平15系統 平塚駅南口（22番乗り場）〜すみれ平循環 約4.3km（復路の一部区間は手動運転）", refs: [3] },
+      operationType: { value: "レベル2（運転士乗務、有償・予約不要）", refs: [1, 3] },
       lv4Approval: { value: LV4_APPROVAL.NONE, refs: [] },
       stakeholders: [
         { role: "自治体", name: "平塚市（神奈川県）", refs: [1, 2] },
@@ -887,7 +887,8 @@ const EXPERIMENTS = [
       ],
       references: [
         { id: 1, title: "いすゞ、神奈川県平塚市の自動運転バス実証実験に「エルガEV 自動運転バス」を提供", url: "https://www.isuzu.co.jp/newsroom/details/20251022_1.html", date: "2025-10-22", source: "いすゞ自動車 ニュースルーム", checkedAt: null },
-        { id: 2, title: "【神奈川県平塚市】自動運転大型路線バスの実証実験を実施しました", url: "https://aisan-mobility.com/202501hiratuka/", date: "2025-04-22", source: "アイサンテクノロジー株式会社", checkedAt: null }
+        { id: 2, title: "【神奈川県平塚市】自動運転大型路線バスの実証実験を実施しました", url: "https://aisan-mobility.com/202501hiratuka/", date: "2025-04-22", source: "アイサンテクノロジー株式会社", checkedAt: null },
+        { id: 3, title: "自動運転バス実証実験", url: "https://www.city.hiratsuka.kanagawa.jp/machizukuri/page84_00063.html", date: "2026-12-01", source: "平塚市", checkedAt: "2026-12-07T00:00:00Z" }
       ]
     },
   {
@@ -6035,26 +6036,27 @@ const EXPERIMENTS = [
       name: { value: "多摩市（諏訪・永山地区）自動運転車両 実証走行（東京都）", refs: [1] },
       location: { value: "東京都多摩市（諏訪・永山地区）", lat: 35.625, lng: 139.445, refs: [1] },
       prefecture: { value: PREF.TOKYO, refs: [1] },
-      period: { value: "2026年9月上旬〜（実証走行後に地域住民向け一般試乗を予定）", refs: [1] },
-      status: { value: STATUS.ACTIVE, refs: [1] },
+      period: { value: "2026年9月上旬〜 実証走行／2027年2月2日〜26日 オンデマンド型サービス実証（火〜金、祝日除く）", refs: [1, 2] },
+      status: { value: STATUS.ACTIVE_PLANNED, refs: [1, 2] },
       description: {
-        value: "東京都都市整備局が、多摩ニュータウンの諏訪・永山地区で実施する自動運転車両の実証走行。坂道や複雑な交差点など地区特有の道路環境への適応を検証し、シミュレーションによる安全確認、現地リスクアセスメント、遠隔監視の運用検証を行う。実証走行後に地域住民向けの試乗を予定し、詳細は特設サイトで案内される。",
-        refs: [1]
+        value: "東京都都市整備局が、多摩ニュータウンの諏訪・永山地区で実施する自動運転車両の実証走行。坂道や複雑な交差点など地区特有の道路環境への適応を検証し、シミュレーションによる安全確認、現地リスクアセスメント、遠隔監視の運用検証を行う。実証走行後に地域住民向けの試乗を予定し、詳細は特設サイトで案内される。2026年12月1日、日産自動車は2027年2月2日〜26日に東京都の事業としてオンデマンド型の自動運転モビリティサービス実証を行うと発表。セレナベースの自動運転開発車両3台で、一般道と団地敷地内を含む約14か所の乗降地点間をスマートフォンで予約・配車し（8:30〜16:00）、試乗モニター約400名（都内在住18歳以上、12月28日まで募集）を対象に、サービス運用上の課題や安全性・快適性・利便性の評価、地域の受容性を検証する。",
+        refs: [1, 2]
       },
       vehicle: { value: VEH.NISSAN_SERENA, refs: [1] },
       adSystem: { value: ADS.NISSAN, refs: [1] },
       route: { value: "多摩市諏訪・永山地区内（詳細ルートは発表資料の地図参照）", refs: [1] },
-      operationType: { value: "レベル2（運転手搭乗型）", refs: [1] },
+      operationType: { value: "レベル2（運転手搭乗型）。2027年2月はセーフティドライバー同乗のオンデマンド運行（モニター約400名）", refs: [1, 2] },
       lv4Approval: { value: LV4_APPROVAL.NONE, refs: [] },
       stakeholders: [
         { role: "事業主体", name: "東京都 都市整備局", refs: [1] },
         { role: "運行管理", name: "株式会社Moplus", refs: [1] },
-        { role: "協力", name: "日産自動車株式会社", refs: [1] },
+        { role: "協力", name: "日産自動車株式会社", refs: [1, 2] },
         { role: "協力", name: "多摩市（東京都）", refs: [1] },
         { role: "運行支援", name: "京王自動車株式会社", refs: [1] }
       ],
       references: [
-        { id: 1, title: "多摩市（諏訪・永山地区）において自動運転車両の実証走行を行います！", url: "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026090413", date: "2026-09-04", source: "東京都都市整備局", checkedAt: "2026-10-12T00:00:00Z" }
+        { id: 1, title: "多摩市（諏訪・永山地区）において自動運転車両の実証走行を行います！", url: "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026090413", date: "2026-09-04", source: "東京都都市整備局", checkedAt: "2026-10-12T00:00:00Z" },
+        { id: 2, title: "日産自動車、東京都多摩市で実施する自動運転モビリティサービス実証実験の詳細を発表", url: "https://global.nissannews.com/ja-JP/releases/261201-02-j", date: "2026-12-01", source: "日産自動車", checkedAt: "2026-12-07T00:00:00Z" }
       ]
     },
     {
@@ -6498,6 +6500,60 @@ const EXPERIMENTS = [
       ],
       references: [
         { id: 1, title: "自動運転バスの性能向上に向け、AIを活用した実証運行を実施します！", url: "https://www.city.hiroshima.lg.jp/buspf/1038971/1053533.html", date: "2026-08-27", source: "広島市", checkedAt: "2026-11-30T00:00:00Z" }
+      ]
+    },
+  {
+      id: "exp-285",
+      name: { value: "袖ケ浦市 自動運転バス実証運行（2026年度・袖ケ浦駅北口〜袖ケ浦バスターミナル）", refs: [1] },
+      location: { value: "千葉県袖ケ浦市（JR袖ケ浦駅北口〜袖ケ浦バスターミナル）", lat: 35.438, lng: 139.958, refs: [1] },
+      prefecture: { value: PREF.CHIBA, refs: [1] },
+      period: { value: "2026年9月1日〜テスト運行／2026年12月1日〜2027年2月26日 一般運行（年末年始12月29日〜1月3日は運休）", refs: [1, 2] },
+      status: { value: STATUS.ACTIVE, refs: [1] },
+      description: {
+        value: "袖ケ浦市が国・千葉県の補助を受けて実施する「袖ケ浦市自動運転社会実装推進事業」（事業費約1億6648万円）の実証運行。ティアフォー製Minibus 2.2（定員15名・着席、自動運転時最高40km/h）1台を用い、袖ケ浦駅北口〜袖ケ浦バスターミナル間2.6kmを1日5往復、予約不要・無料で運行する。日東交通が運行・遠隔監視を担う。2027年度に有償運行とレベル4認可取得、2028年度のレベル4運行を目指す。",
+        refs: [1, 2]
+      },
+      vehicle: { value: VEH.TIER_IV_MINIBUS_2, refs: [1] },
+      adSystem: { value: ADS.TIER_IV, refs: [1] },
+      route: { value: "袖ケ浦駅北口（2番乗り場）〜神納1丁目〜袖ケ浦バスターミナル（5番乗り場） 片道約2.6km", refs: [1] },
+      operationType: { value: "レベル2（運転手乗務、無料・予約不要、1日5往復）", refs: [1, 2] },
+      lv4Approval: { value: LV4_APPROVAL.NONE, refs: [] },
+      stakeholders: [
+        { role: "自治体・事業主体", name: "袖ケ浦市（千葉県）", refs: [1] },
+        { role: "自動運転システム開発", name: "株式会社ティアフォー", refs: [1] },
+        { role: "運行事業者", name: "日東交通株式会社", refs: [1, 2] },
+        { role: "高精度地図提供", name: "アイサンテクノロジー株式会社", refs: [1] },
+        { role: "リスクアセスメント", name: "SOMPOリスクマネジメント株式会社", refs: [1] }
+      ],
+      references: [
+        { id: 1, title: "袖ケ浦市自動運転社会実装推進事業", url: "https://www.city.sodegaura.lg.jp/site/autonomousbus/", date: "2026-12-04", source: "袖ケ浦市", checkedAt: "2026-12-07T00:00:00Z" },
+        { id: 2, title: "自動運転バス無料運行へ 12月から来年2月26日実証 持続可能な公共交通目指す 袖ケ浦市", url: "https://news.yahoo.co.jp/articles/fc52622c8e3ee69dbeb7723f16999737cc834026", date: "2026-11-30", source: "千葉日報（Yahoo!ニュース）", checkedAt: "2026-12-07T00:00:00Z" }
+      ]
+    },
+  {
+      id: "exp-286",
+      name: { value: "稚内市 自動運転EVバス実証運行（2026年度・中心市街地）", refs: [1] },
+      location: { value: "北海道稚内市（中心市街地、キタカラ〜フェリーターミナル・市立病院・市役所周辺）", lat: 45.416, lng: 141.677, refs: [1] },
+      prefecture: { value: PREF.HOKKAIDO, refs: [1] },
+      period: { value: "2026年10月14日〜18日、21日〜25日（計10日間）", refs: [1] },
+      status: { value: STATUS.COMPLETED, refs: [1] },
+      description: {
+        value: "稚内市が「自動運転社会実装推進事業」として、運転手不足による公共交通の維持困難に対応するため実施した初の自動運転EVバス実証運行。キタカラ（JR稚内駅）発着で、フェリーターミナル、市立病院、市役所などを結ぶ中心市街地の2系統を1日5便、無料・事前予約制（LINE・電話）で運行した。定員は着座13名。公募型プロポーザルではティアフォーとIoT・M2Mフォーラムの共同提案が優先交渉事業者に選定された。2026年度はレンタル車両で技術検証・社会受容性評価を行い、2027年度に車両購入とルート固定の実証継続、2028年度のレベル4無人運行を目指す。",
+        refs: [1, 2]
+      },
+      vehicle: { value: VEH.SMALL_BUS_GENERIC, refs: [1] },
+      adSystem: { value: ADS.TIER_IV, refs: [1] },
+      route: { value: "キタカラ（稚内駅）発着、フェリーターミナル・市立病院・市役所等を巡る中心市街地2系統", refs: [1] },
+      operationType: { value: "レベル2（補助員同乗、無料・事前予約制）", refs: [1, 2] },
+      lv4Approval: { value: LV4_APPROVAL.NONE, refs: [] },
+      stakeholders: [
+        { role: "自治体・事業主体", name: "稚内市（北海道）", refs: [1] },
+        { role: "自動運転システム開発", name: "株式会社ティアフォー", refs: [1] },
+        { role: "共同提案", name: "一般社団法人IoT・M2Mフォーラム", refs: [1] }
+      ],
+      references: [
+        { id: 1, title: "自動運転社会実装推進事業", url: "https://www.city.wakkanai.hokkaido.jp/kurashi/kotsu/jidounten.html", date: "2026-10-07", source: "稚内市", checkedAt: "2026-12-07T00:00:00Z" },
+        { id: 2, title: "自動運転ＥＶバス運行 中心市街地 １４日からキタカラ前発着", url: "https://wakkanaipress.com/2026/10/03/25085/", date: "2026-10-03", source: "日刊宗谷", checkedAt: null }
       ]
     },
 ];
